@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>With Love — Our Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>With Love</h1>
+        <h2 class="names">Mason &amp; Alexa</h2>
+        <p class="subtitle">Celebrating us — 9/15/23</p>
+        <p id="nicknames" class="note" aria-hidden="true">For Alexa — my baby, my princess</p>
+        <div class="nick-control">
+          <button id="nick-toggle" class="nick-toggle" aria-pressed="false">Show nicknames</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="gallery-section">
+      <div class="grid-wrap">
+        <div class="grid collapsed" id="gallery">
+        <!-- Images (replace with your photos) -->
+  <figure class="card"><img src="gallery/images/1B005888-C16C-4EC1-B06E-870F2B07CEEA.jpeg" alt="photo 1" loading="lazy"><figcaption>Alexa and babies</figcaption></figure>
+  <figure class="card"><img src="gallery/images/1st.jpeg" alt="photo 2" loading="lazy"><figcaption>1st time</figcaption></figure>
+  <figure class="card"><img src="gallery/images/IMG_2028.png" alt="photo 3" loading="lazy"><figcaption>2nd Time</figcaption></figure>
+  <figure class="card"><img src="gallery/images/favofher.jpeg" alt="photo 4" loading="lazy"><figcaption>My favorite of you</figcaption></figure>
+  <figure class="card"><img src="gallery/images/fav.png" alt="favorite of her" loading="lazy"><figcaption>My favorite of us</figcaption></figure>
+  <figure class="card"><img src="gallery/images/funny.png" alt="favorite of us" loading="lazy"><figcaption>Funniest</figcaption></figure>
+        </div>
+        <div class="grid-actions">
+          <button id="show-more" class="show-more" aria-expanded="false">Show more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="lb-close" class="lb-close" aria-label="Close">✕</button>
+      <img id="lb-img" src="" alt="Expanded photo">
+      <div id="lb-caption" class="lb-caption"></div>
+      <button id="lb-prev" class="lb-nav" aria-label="Previous">‹</button>
+      <button id="lb-next" class="lb-nav" aria-label="Next">›</button>
+    </div>
+
+    <footer class="footer">Made with ❤️ • 9/15/23</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

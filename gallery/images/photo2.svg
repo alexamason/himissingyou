@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+  <defs>
+    <linearGradient id='g2' x1='0' x2='1'>
+      <stop offset='0' stop-color='#fff1e6'/>
+      <stop offset='1' stop-color='#ffe7d6'/>
+    </linearGradient>
+  </defs>
+  <rect width='100%' height='100%' fill='url(#g2)' />
+  <!-- soft framed card to match other placeholders -->
+  <rect x='60' y='80' width='1080' height='560' rx='20' fill='#fff9f7' stroke='#ffe7d6' stroke-width='6' />
+  <g transform='translate(80,140)' fill='#7a4b45' font-family='Segoe UI, Arial'>
+    <text x='0' y='0' font-size='56' font-weight='700'>Sunset walk</text>
+    <text x='0' y='54' font-size='22' opacity='0.95'>A walk at golden hour</text>
+    <text x='0' y='88' font-size='18' opacity='0.85'>Mason &amp; Alexa — baby</text>
+  </g>
+  <!-- subtle decorative circle, aligned with other placeholders -->
+  <circle cx='980' cy='560' r='28' fill='#ffd6d6' opacity='0.95' />
+</svg>
